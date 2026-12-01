@@ -1,0 +1,8 @@
+{
+  "name": "Królestwo Szachów",
+  "description": "Kolorowy osobisty trener szachów dla dzieci z analizą partii w czasie rzeczywistym, interaktywnymi lekcjami, botami o zmiennym poziomie trudności, gamifikacją oraz analizą historycznych błędów.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
